@@ -18,3 +18,5 @@ Long description goes here
 ## Signals
 
 ### position_changed(`Object` node, `Vector2` new_pos)
+
+Example signal
