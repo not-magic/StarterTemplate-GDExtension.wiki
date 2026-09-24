@@ -12,8 +12,8 @@ Long description goes here
 
 | Type | Name | Default | Description |
 |------|------|---------|-------------|
-| `float` | amplitude | `10.0` | Example Amplitude Docs |
-| `float` | speed | `1.0` | Example Speed Docs |
+| `float` | <a name="member-amplitude"></a>amplitude | `10.0` | Example Amplitude Docs |
+| `float` | <a name="member-speed"></a>speed | `1.0` | Example Speed Docs |
 
 ## Signals
 
