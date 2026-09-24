@@ -1,0 +1,1 @@
+Starter page (for testing wiki automation)
